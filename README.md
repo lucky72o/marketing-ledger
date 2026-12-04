@@ -1,6 +1,6 @@
 # Marketing Ledger
 
-The Marketing Ledger is a set of rules about marketing. It starts with search engine optimisation and visibility in AI answers, and other areas are added as topics. Each rule carries a grade, and each grade is computed from the evidence items listed under the rule. Every evidence item links its source, quotes it, and says how the source measured what it claims. The ledger is kept current by a nightly process, with a human approval step before any rule becomes Confirmed.
+The Marketing Ledger is a set of rules about marketing. It starts with search engine optimisation and visibility in AI answers, and other areas are added as topics. Each rule carries a grade, and each grade is computed from the evidence items listed under the rule. Every evidence item links its source, quotes it, and says how the source measured what it claims. The ledger is kept current by a nightly process. A model check decides every move into or out of Confirmed.
 
 Grades are computed from the listed evidence, not asserted.
 
@@ -49,7 +49,7 @@ Some details that change the counts:
 Who changes what:
 
 - Appending evidence, and any rule entering or moving among Unproven, Contested and Likely, happens automatically. Retiring a Likely rule is automatic too.
-- Only the maintainer's yes moves a rule into Confirmed, or moves a rule out of Confirmed (downgrade or retirement).
+- A model check decides every move into Confirmed and out of it (downgrade or retirement). It reads the rule and its counted evidence and answers yes or no with a reason, and it can only accept or refuse a change the counts already allow. The pull request that publishes a change lists the model check's decisions with their reasons.
 - Any change to these criteria needs the maintainer's yes.
 
 ## Reading a topic file
