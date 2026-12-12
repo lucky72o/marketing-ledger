@@ -78,7 +78,7 @@ The same quality standards apply to Google's AI features as to regular Search.
 - Would change it: Generic formula pages ranking as well as first-hand pages across several updates.
 - Reviewed: 2026-12-04
 - Review by: 2027-06-02
-- Flags: none
+- Flags: recheck
 - Was: none
 
 ## trust-006: In one 2023 test, human-written pages took the top rankings over AI-written pages, though not every top position.
