@@ -21,16 +21,16 @@ Own results: Advice only so far: none of the maintainer's own results yet.
 
 ## backlinks-002: Google treats buying or selling links that pass ranking credit as link spam, but paid links are allowed when they carry rel=sponsored or rel=nofollow.
 
-- Grade: Unproven
-- Reads as: A claim to watch
+- Grade: Likely
+- Reads as: Do this unless it costs a lot
 - Platforms: google
 - Applies when: none
 - Does not apply when: none
-- Evidence for: e-202612-0143
+- Evidence for: e-202612-0143, e-202612-n0049, e-202612-n0090
 - Evidence against: none
 - Would change it: Google's spam policy allowing followed paid links, or penalising paid links that carry rel=sponsored.
-- Reviewed: 2026-12-04
-- Review by: 2027-06-02
+- Reviewed: 2026-12-12
+- Review by: 2027-06-10
 - Flags: none
 - Was: none
 
@@ -645,3 +645,18 @@ The study is directional and from a single vendor.
 - Was: none
 
 This rests on one reported case.
+
+## backlinks-043: In Google Search results shown to users within the EEA, pages that break the site reputation policy may be categorized as separate from the main domain but are not subject to the impact of a manual action.
+
+- Grade: Likely
+- Reads as: Do this unless it costs a lot
+- Platforms: google
+- Applies when: Google Search results shown to users within the EEA, for pages that break the site reputation policy
+- Does not apply when: Results shown to users outside the EEA
+- Evidence for: e-202612-n0050, e-202612-n0091
+- Evidence against: none
+- Would change it: Google documentation stating that manual actions for site reputation abuse do affect results shown in the EEA, or that the separate categorization no longer applies there
+- Reviewed: 2026-12-12
+- Review by: 2027-06-10
+- Flags: none
+- Was: none

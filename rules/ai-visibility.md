@@ -26,7 +26,7 @@ Own results: none yet.
 - Platforms: none
 - Applies when: Brand recommendation questions
 - Does not apply when: none
-- Evidence for: e-202612-0016
+- Evidence for: e-202612-0016, e-202612-n0075
 - Evidence against: none
 - Would change it: Evidence that a brand's own content alone moves recommendation rates without outside mentions
 - Reviewed: 2026-12-04
@@ -41,7 +41,7 @@ Own results: none yet.
 - Platforms: google
 - Applies when: Google AI Overview visibility in the studies cited
 - Does not apply when: ChatGPT, where the same data shows a very weak link
-- Evidence for: e-202612-0351, e-202612-0352, e-202612-0353
+- Evidence for: e-202612-0351, e-202612-0352, e-202612-0353, e-202612-n0101
 - Evidence against: none
 - Would change it: A study where backlinks correlate with AI visibility at least as strongly as branded mentions
 - Reviewed: 2026-12-04
@@ -58,7 +58,7 @@ Correlation, not proof of cause.
 - Platforms: google, chatgpt, perplexity
 - Applies when: Choosing which AI engine to target for a small brand
 - Does not apply when: none
-- Evidence for: e-202612-0354
+- Evidence for: e-202612-0354, e-202612-n0101
 - Evidence against: none
 - Would change it: A repeat study with a similar correlation across all three engines
 - Reviewed: 2026-12-04
@@ -75,7 +75,7 @@ The correlation figures come from one vendor study dated July 2025.
 - Platforms: chatgpt, claude, google
 - Applies when: Brands building presence beyond their own site
 - Does not apply when: none
-- Evidence for: e-202612-0489, e-202612-0490, e-202612-0491
+- Evidence for: e-202612-0489, e-202612-0490, e-202612-0491, e-202612-n0079
 - Evidence against: none
 - Would change it: A test showing that more mentions in more places do not change recommendation rates
 - Reviewed: 2026-12-04
@@ -236,7 +236,7 @@ Vendor figures for a past period.
 - Applies when: Google AI Overviews, Claude and Perplexity
 - Does not apply when: ChatGPT after its mid-August 2026 change
 - Evidence for: e-202612-0634, e-202612-0633, e-202612-0124
-- Evidence against: none
+- Evidence against: e-202612-n0110
 - Would change it: Tracker data showing Reddit's share also collapsing on these engines
 - Reviewed: 2026-12-04
 - Review by: 2027-03-04
@@ -250,7 +250,7 @@ Vendor figures for a past period.
 - Platforms: google, claude
 - Applies when: Emerging brands that are not yet the consensus pick
 - Does not apply when: Established category leaders, whose guides earn both citations and recommendations
-- Evidence for: e-202612-0015, e-202612-0047
+- Evidence for: e-202612-0015, e-202612-0047, e-202612-n0075
 - Evidence against: none
 - Would change it: A larger sample where self-published lists convert citations to recommendations for non-leaders
 - Reviewed: 2026-12-04
@@ -980,7 +980,7 @@ Practitioner anecdote.
 - Platforms: google
 - Applies when: Sizing AI Overview exposure for a query set
 - Does not apply when: none
-- Evidence for: e-202612-0033
+- Evidence for: e-202612-0033, e-202612-n0005
 - Evidence against: none
 - Would change it: A broad sample with a flat rate across industries and query types
 - Reviewed: 2026-12-04

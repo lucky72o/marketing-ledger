@@ -11,7 +11,7 @@ Own results: Advice only so far: none of the maintainer's own results yet.
 - Platforms: google
 - Applies when: template pages that differ only by a swapped place name or keyword
 - Does not apply when: pages whose body changes with real page-specific data
-- Evidence for: e-202612-0174, e-202612-0178, e-202612-0269
+- Evidence for: e-202612-0174, e-202612-0178, e-202612-0269, e-202612-n0020, e-202612-n0114
 - Evidence against: none
 - Would change it: a large set of variable-swap pages with identical text ranking and staying indexed on Google over a long period with no spam action
 - Reviewed: 2026-12-04
@@ -116,7 +116,7 @@ Own results: Advice only so far: none of the maintainer's own results yet.
 - Platforms: google
 - Applies when: bulk publishing of hundreds of pages a day on one site
 - Does not apply when: none
-- Evidence for: e-202612-0478, e-202612-0479
+- Evidence for: e-202612-0478, e-202612-0479, e-202612-n0114
 - Evidence against: e-202612-0480
 - Would change it: large daily batches of valuable pages being indexed fully and not treated as spam
 - Reviewed: 2026-12-04

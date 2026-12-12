@@ -106,7 +106,7 @@ The ranges quoted in the sources (for example 2,500 to 3,500 words for pillars) 
 - Applies when: Posts answering a question or a how-to query
 - Does not apply when: none
 - Evidence for: e-202612-0682, e-202612-0683, e-202612-0681, e-202612-0812
-- Evidence against: e-202612-0811
+- Evidence against: e-202612-0811, e-202612-n0074
 - Would change it: Matched posts with a delayed answer being quoted in featured or AI answers as often as answer-first posts, or a study that measures citation rate against answer length.
 - Reviewed: 2026-12-04
 - Review by: 2027-06-02

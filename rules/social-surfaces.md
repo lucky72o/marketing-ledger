@@ -256,7 +256,7 @@ Reports are self-reported and show early discovery, not lasting rank.
 - Platforms: google, chatgpt
 - Applies when: Brand visibility in AI answers, one 2026 correlation study
 - Does not apply when: none
-- Evidence for: e-202612-0372
+- Evidence for: e-202612-0372, e-202612-n0102
 - Evidence against: none
 - Would change it: A controlled test where adding YouTube mentions does not change AI brand visibility
 - Reviewed: 2026-12-04

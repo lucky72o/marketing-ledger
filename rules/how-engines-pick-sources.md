@@ -90,7 +90,7 @@ Both main figures come from one vendor's data and the share may keep moving.
 - Platforms: google, chatgpt
 - Applies when: Google AI features and ChatGPT answers to buyer questions
 - Does not apply when: none
-- Evidence for: e-202612-0010, e-202612-0594
+- Evidence for: e-202612-0010, e-202612-0594, e-202612-n0003
 - Evidence against: none
 - Would change it: Logs of an engine's searches show it sends one query per answer with no related sub-queries.
 - Reviewed: 2026-12-04
@@ -246,7 +246,7 @@ Described by third-party analysts, not confirmed by Perplexity.
 - Platforms: none
 - Applies when: none
 - Does not apply when: none
-- Evidence for: e-202612-0606
+- Evidence for: e-202612-0606, e-202612-n0073
 - Evidence against: none
 - Would change it: A study of cited pages finds these four traits do not separate cited pages from uncited ones.
 - Reviewed: 2026-12-04
@@ -471,5 +471,35 @@ Presented as a theory by its source, not a measured result.
 - Would change it: Repeating the experiment shows the engines do not repeat the false post.
 - Reviewed: 2026-12-04
 - Review by: 2027-03-04
+- Flags: none
+- Was: none
+
+## how-engines-pick-sources-031: Content reportedly has to pass an eligibility gate to appear in the discovery feed: content that breaks policy is filtered out, and low-quality content gets an experience-and-trust check before it can be filtered.
+
+- Grade: Unproven
+- Reads as: A claim to watch
+- Platforms: google
+- Applies when: Content that seeks to appear in the discovery feed
+- Does not apply when: none
+- Evidence for: e-202612-n0057
+- Evidence against: none
+- Would change it: Documentation or tests showing that policy-breaking or low-quality content reaches the feed without such a gate
+- Reviewed: 2026-12-12
+- Review by: none
+- Flags: none
+- Was: none
+
+## how-engines-pick-sources-032: Data from the Google doc leak and Mark Williams-Cook's research are said to show that user signals play a role in Google ranking, so matching user intent has value.
+
+- Grade: Unproven
+- Reads as: A claim to watch
+- Platforms: google
+- Applies when: Pages that aim to rank in Google Search
+- Does not apply when: AI answer engines other than Google
+- Evidence for: e-202612-n0124
+- Evidence against: none
+- Would change it: Evidence that Google does not use user signals in ranking, or that intent match does not affect how pages rank
+- Reviewed: 2026-12-12
+- Review by: none
 - Flags: none
 - Was: none

@@ -11,7 +11,7 @@ Own results: none yet.
 - Platforms: google, chatgpt, perplexity, gemini, claude
 - Applies when: Pages whose content is injected by client-side JavaScript
 - Does not apply when: none
-- Evidence for: e-202612-0056, e-202612-0184, e-202612-0261
+- Evidence for: e-202612-0056, e-202612-0184, e-202612-0261, e-202612-n0019, e-202612-n0115
 - Evidence against: none
 - Would change it: A controlled test showing agents and crawlers read JavaScript-injected content as reliably as server-rendered content
 - Reviewed: 2026-12-04
@@ -73,7 +73,7 @@ Crawler names and roles are set by each vendor and can change.
 - Platforms: chatgpt, perplexity
 - Applies when: Sites using robots.txt to control AI fetches made on a user's request
 - Does not apply when: Search and training crawlers, which vendors say they control through robots.txt
-- Evidence for: e-202612-0049, e-202612-0050, e-202612-0052
+- Evidence for: e-202612-0049, e-202612-0050, e-202612-0052, e-202612-n0078
 - Evidence against: none
 - Would change it: Vendor documentation saying these fetchers follow robots.txt
 - Reviewed: 2026-12-04
@@ -165,7 +165,7 @@ ChatGPT Search inclusion is managed through OAI-SearchBot, not ChatGPT-User.
 - Platforms: google
 - Applies when: Sites aiming at AI Overviews or AI Mode
 - Does not apply when: none
-- Evidence for: e-202612-0060, e-202612-0059
+- Evidence for: e-202612-0060, e-202612-0059, e-202612-n0099, e-202612-n0121
 - Evidence against: none
 - Would change it: Google announcing support for llms.txt or another AI file
 - Reviewed: 2026-12-04
@@ -181,7 +181,7 @@ ChatGPT Search inclusion is managed through OAI-SearchBot, not ChatGPT-User.
 - Applies when: Sites that want to be cited by these assistants
 - Does not apply when: Google, which does not use these files
 - Evidence for: e-202612-0059
-- Evidence against: none
+- Evidence against: e-202612-n0076
 - Would change it: A test showing these assistants never fetch or use llms.txt when present
 - Reviewed: 2026-12-04
 - Review by: 2027-06-02
@@ -368,7 +368,7 @@ Proposed by one author who promotes the idea.
 - Platforms: google, bing
 - Applies when: New pages waiting to be indexed
 - Does not apply when: none
-- Evidence for: none
+- Evidence for: e-202612-n0020
 - Evidence against: none
 - Would change it: Index-time data showing no slowdown
 - Reviewed: 2026-12-04
@@ -925,5 +925,35 @@ Thresholds are set by Google and may change.
 - Would change it: A test showing multiple H1s or heavy bold perform better
 - Reviewed: 2026-12-04
 - Review by: 2027-06-02
+- Flags: none
+- Was: none
+
+## technical-061: Google says sites hosting a significant amount of explicit video content without crawlable video files may see all their explicit pages, including non-video pages, demoted in both web and video search results.
+
+- Grade: Likely
+- Reads as: Do this unless it costs a lot
+- Platforms: google
+- Applies when: Sites that host a significant amount of explicit video content and do not give Google crawlable video files
+- Does not apply when: Sites whose video files are crawlable, and sites without a significant amount of explicit video content
+- Evidence for: e-202612-n0098, e-202612-n0120
+- Evidence against: none
+- Would change it: Google documentation dropping or narrowing this demotion, or evidence that non-video explicit pages on such sites are not demoted
+- Reviewed: 2026-12-12
+- Review by: 2027-06-10
+- Flags: none
+- Was: none
+
+## technical-062: In one case, Cloudflare's verified bot category labelled most ChatGPT-User requests and ClaudeBot as verified but none of the Claude-User or PerplexityBot requests, so a rule that lets in only verified bots can miss those fetchers.
+
+- Grade: Unproven
+- Reads as: A claim to watch
+- Platforms: chatgpt, claude, perplexity
+- Applies when: Sites behind Cloudflare that use the verified bot category to decide which AI crawlers and fetchers to allow, as seen on one test site
+- Does not apply when: Sites not behind Cloudflare, or sites that allow AI bots by their own rules and not by the verified label
+- Evidence for: e-202612-n0107, e-202612-n0108, e-202612-n0109
+- Evidence against: none
+- Would change it: Logs from other Cloudflare sites showing Claude-User or PerplexityBot requests labelled as verified, or Cloudflare adding them to its verified bot list
+- Reviewed: 2026-12-12
+- Review by: none
 - Flags: none
 - Was: none

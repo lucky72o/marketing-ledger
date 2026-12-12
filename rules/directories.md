@@ -174,3 +174,18 @@ Review thresholds are set by the vendors and may change.
 - Was: none
 
 The registry docs expect aggregators to pull regularly but infrequently; that does not show which directories actually do.
+
+## directories-012: On Zapier, an app listing stays in Beta with a nofollow link until the app is embedded or 90 days have passed.
+
+- Grade: Unproven
+- Reads as: A claim to watch
+- Platforms: none
+- Applies when: Products that publish an app integration in the Zapier app directory and expect a followed link from the listing.
+- Does not apply when: Listings in other directories, and Zapier listings that have already left Beta.
+- Evidence for: e-202612-n0118
+- Evidence against: none
+- Would change it: Zapier documentation or checked listings showing that Beta listings carry a followed link, or that the link stays nofollow after the app is embedded or 90 days have passed.
+- Reviewed: 2026-12-12
+- Review by: none
+- Flags: none
+- Was: none

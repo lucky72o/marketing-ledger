@@ -11,7 +11,7 @@ Own results: none yet.
 - Platforms: none
 - Applies when: Content plans that aim at being cited or mentioned in AI answers
 - Does not apply when: none
-- Evidence for: e-202612-0200
+- Evidence for: e-202612-0200, e-202612-n0081
 - Evidence against: none
 - Would change it: A study showing that clicks predict citations, brand search and signups well enough to be the only metric
 - Reviewed: 2026-12-04
@@ -103,8 +103,8 @@ The day counts are a working rule of thumb, not a measured threshold.
 - Platforms: google
 - Applies when: Sites the report has rolled out to (all sites by 31 Aug 2026)
 - Does not apply when: Sites that need click or position data for AI features
-- Evidence for: e-202612-0004
-- Evidence against: none
+- Evidence for: e-202612-0004, e-202612-n0034
+- Evidence against: e-202612-n0029, e-202612-n0017, e-202612-n0047, e-202612-n0092
 - Would change it: Google adding clicks, CTR or position to the report
 - Reviewed: 2026-12-04
 - Review by: 2027-06-02
@@ -338,7 +338,7 @@ Studies report different sizes of drop, from single digits to well over half.
 - Platforms: google
 - Applies when: Forecasts of search volume
 - Does not apply when: none
-- Evidence for: e-202612-0399
+- Evidence for: e-202612-0399, e-202612-n0123
 - Evidence against: e-202612-0400, e-202612-0401
 - Would change it: Measured search volume showing a drop of that size
 - Reviewed: 2026-12-04
@@ -358,5 +358,20 @@ Studies report different sizes of drop, from single digits to well over half.
 - Would change it: Large automated SERP sessions completing without the block page
 - Reviewed: 2026-12-04
 - Review by: 2027-06-02
+- Flags: none
+- Was: none
+
+## measurement-024: In one case, clicks on citation links in Claude's answers arrived with no tag and no referrer, so GA4 records them as Direct traffic that cannot be told apart from someone typing the address.
+
+- Grade: Unproven
+- Reads as: A claim to watch
+- Platforms: claude
+- Applies when: Reading GA4 traffic reports to count visits that come from Claude's citation links
+- Does not apply when: AI engines that pass a referrer or a tag on their citation links
+- Evidence for: e-202612-n0077
+- Evidence against: none
+- Would change it: A test showing that clicks from Claude's citation links arrive with a referrer or a tag that GA4 can attribute
+- Reviewed: 2026-12-12
+- Review by: none
 - Flags: none
 - Was: none

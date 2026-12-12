@@ -630,3 +630,18 @@ Google also links separate AI content to its scaled content abuse spam policy.
 - Review by: 2027-06-02
 - Flags: none
 - Was: none
+
+## on-page-042: In the discovery feed, a small thumbnail reportedly lowers click-through rate and a large hero image raises it, so use large images.
+
+- Grade: Unproven
+- Reads as: A claim to watch
+- Platforms: google
+- Applies when: Pages that seek clicks from the discovery feed
+- Does not apply when: none
+- Evidence for: e-202612-n0058
+- Evidence against: none
+- Would change it: Data showing no click-through difference in the feed between small thumbnails and large hero images
+- Reviewed: 2026-12-12
+- Review by: none
+- Flags: none
+- Was: none

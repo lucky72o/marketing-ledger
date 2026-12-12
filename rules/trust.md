@@ -369,3 +369,18 @@ The 14 day limit is a working convention, not a measured threshold.
 - Was: none
 
 The claim has no published technical detail.
+
+## trust-025: Google Search's spam policies cover attempts to manipulate its systems into ranking content highly and also attempts to manipulate generative AI responses in Google Search.
+
+- Grade: Likely
+- Reads as: Do this unless it costs a lot
+- Platforms: google
+- Applies when: Content or tactics aimed at manipulating rankings or generative AI responses in Google Search
+- Does not apply when: AI answer engines other than Google Search
+- Evidence for: e-202612-n0089
+- Evidence against: none
+- Would change it: Google's spam policies no longer naming generative AI responses in Google Search as covered
+- Reviewed: 2026-12-12
+- Review by: 2027-06-10
+- Flags: none
+- Was: none
