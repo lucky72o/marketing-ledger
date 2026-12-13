@@ -11,7 +11,7 @@ Own results: Advice only so far: none of the maintainer's own results yet.
 - Platforms: none
 - Applies when: none
 - Does not apply when: Directories with low domain rating, no traffic and no editorial quality.
-- Evidence for: e-202612-0116, e-202612-0136
+- Evidence for: e-202612-0116, e-202612-0136, e-202612-n0126
 - Evidence against: none
 - Would change it: A controlled comparison showing listed sites gain no more domain rating or referring domains than similar unlisted sites.
 - Reviewed: 2026-12-04
@@ -71,7 +71,7 @@ Own results: Advice only so far: none of the maintainer's own results yet.
 - Platforms: none
 - Applies when: Small products and new launches.
 - Does not apply when: none
-- Evidence for: e-202612-0132, e-202612-0133, e-202612-0487
+- Evidence for: e-202612-0132, e-202612-0133, e-202612-0487, e-202612-n0127
 - Evidence against: none
 - Would change it: Referral data showing these listings send almost no visits and no AI-search mentions.
 - Reviewed: 2026-12-04

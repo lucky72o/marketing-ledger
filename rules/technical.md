@@ -930,16 +930,16 @@ Thresholds are set by Google and may change.
 
 ## technical-061: Google says sites hosting a significant amount of explicit video content without crawlable video files may see all their explicit pages, including non-video pages, demoted in both web and video search results.
 
-- Grade: Likely
-- Reads as: Do this unless it costs a lot
+- Grade: Confirmed
+- Reads as: Do this
 - Platforms: google
 - Applies when: Sites that host a significant amount of explicit video content and do not give Google crawlable video files
 - Does not apply when: Sites whose video files are crawlable, and sites without a significant amount of explicit video content
 - Evidence for: e-202612-n0098, e-202612-n0120
 - Evidence against: none
 - Would change it: Google documentation dropping or narrowing this demotion, or evidence that non-video explicit pages on such sites are not demoted
-- Reviewed: 2026-12-12
-- Review by: 2027-06-10
+- Reviewed: 2026-12-13
+- Review by: 2027-06-11
 - Flags: none
 - Was: none
 

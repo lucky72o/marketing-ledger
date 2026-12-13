@@ -648,15 +648,15 @@ This rests on one reported case.
 
 ## backlinks-043: In Google Search results shown to users within the EEA, pages that break the site reputation policy may be categorized as separate from the main domain but are not subject to the impact of a manual action.
 
-- Grade: Likely
-- Reads as: Do this unless it costs a lot
+- Grade: Confirmed
+- Reads as: Do this
 - Platforms: google
 - Applies when: Google Search results shown to users within the EEA, for pages that break the site reputation policy
 - Does not apply when: Results shown to users outside the EEA
 - Evidence for: e-202612-n0050, e-202612-n0091
 - Evidence against: none
 - Would change it: Google documentation stating that manual actions for site reputation abuse do affect results shown in the EEA, or that the separate categorization no longer applies there
-- Reviewed: 2026-12-12
-- Review by: 2027-06-10
+- Reviewed: 2026-12-13
+- Review by: 2027-06-11
 - Flags: none
 - Was: none
