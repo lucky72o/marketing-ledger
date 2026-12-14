@@ -935,7 +935,7 @@ Thresholds are set by Google and may change.
 - Platforms: google
 - Applies when: Sites that host a significant amount of explicit video content and do not give Google crawlable video files
 - Does not apply when: Sites whose video files are crawlable, and sites without a significant amount of explicit video content
-- Evidence for: e-202612-n0098, e-202612-n0120
+- Evidence for: e-202612-n0098, e-202612-n0120, e-202612-n0139
 - Evidence against: none
 - Would change it: Google documentation dropping or narrowing this demotion, or evidence that non-video explicit pages on such sites are not demoted
 - Reviewed: 2026-12-13
