@@ -27,7 +27,7 @@ Own results: none yet.
 - Applies when: Brand recommendation questions
 - Does not apply when: none
 - Evidence for: e-202612-0016, e-202612-n0075
-- Evidence against: none
+- Evidence against: e-202612-n0131
 - Would change it: Evidence that a brand's own content alone moves recommendation rates without outside mentions
 - Reviewed: 2026-12-04
 - Review by: 2027-03-04
@@ -850,7 +850,7 @@ Vendor research.
 - Platforms: none
 - Applies when: Agent-driven recommendations
 - Does not apply when: none
-- Evidence for: e-202612-0057
+- Evidence for: e-202612-0057, e-202612-n0131
 - Evidence against: none
 - Would change it: An independent test finding no recommendation gap between readable and unreadable sites
 - Reviewed: 2026-12-04

@@ -11,7 +11,7 @@ Own results: none yet.
 - Platforms: google
 - Applies when: Searchable posts where existing pages are generic or repeat each other
 - Does not apply when: none
-- Evidence for: e-202612-0098, e-202612-0461, e-202612-0462, e-202612-0463, e-202612-0577, e-202612-0677, e-202612-0678, e-202612-0679
+- Evidence for: e-202612-0098, e-202612-0461, e-202612-0462, e-202612-0463, e-202612-0577, e-202612-0677, e-202612-0678, e-202612-0679, e-202612-n0129
 - Evidence against: none
 - Would change it: Pages with no unique element ranking and being cited as often as pages that carry one, in a matched comparison of the same queries
 - Reviewed: 2026-12-04

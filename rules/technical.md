@@ -21,16 +21,16 @@ Own results: none yet.
 
 ## technical-002: Pages that AI crawlers cannot reach limit AI visibility, and letting those crawlers in (robots.txt, firewall, CDN) can lift AI traffic.
 
-- Grade: Unproven
-- Reads as: A claim to watch
+- Grade: Likely
+- Reads as: Do this unless it costs a lot
 - Platforms: chatgpt, perplexity, claude, google
 - Applies when: Sites that want to be cited by AI assistants
 - Does not apply when: Sites that choose to block AI crawlers
-- Evidence for: e-202612-0481, e-202612-0482
+- Evidence for: e-202612-0481, e-202612-0482, e-202612-n0148, e-202612-n0149, e-202612-n0166
 - Evidence against: none
 - Would change it: Sites that fix crawler access and see no change in AI referrals or citations over a long enough window
-- Reviewed: 2026-12-04
-- Review by: 2027-06-02
+- Reviewed: 2026-12-16
+- Review by: 2027-06-14
 - Flags: none
 - Was: none
 
@@ -56,7 +56,7 @@ Own results: none yet.
 - Platforms: chatgpt, perplexity, claude
 - Applies when: Sites setting robots.txt rules for OpenAI, Anthropic, Perplexity or Meta bots
 - Does not apply when: none
-- Evidence for: e-202612-0048, e-202612-0053, e-202612-0052, e-202612-0049, e-202612-0050
+- Evidence for: e-202612-0048, e-202612-0053, e-202612-0052, e-202612-0049, e-202612-0050, e-202612-n0168
 - Evidence against: none
 - Would change it: A vendor merging its search and training crawlers under one control, or a test showing training-bot blocks remove citations
 - Reviewed: 2026-12-04

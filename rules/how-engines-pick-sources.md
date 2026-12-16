@@ -338,7 +338,7 @@ The figure is second-hand from a study with no link.
 - Platforms: google
 - Applies when: Google Search
 - Does not apply when: none
-- Evidence for: e-202612-0612, e-202612-0613, e-202612-0614
+- Evidence for: e-202612-0612, e-202612-0613, e-202612-0614, e-202612-n0129
 - Evidence against: none
 - Would change it: Pages that repeat existing content are shown ranking as well as original ones, or Google denies scoring new information.
 - Reviewed: 2026-12-04
@@ -372,7 +372,7 @@ A survey of opinion, not a measurement of Google.
 - Platforms: google
 - Applies when: Google Search
 - Does not apply when: none
-- Evidence for: e-202612-0428, e-202612-0429, e-202612-0430
+- Evidence for: e-202612-0428, e-202612-0429, e-202612-0430, e-202612-n0129
 - Evidence against: e-202612-0431
 - Would change it: Ranking data shows new small sites almost never reach top results in their niche.
 - Reviewed: 2026-12-04
