@@ -11,7 +11,7 @@ Own results: none yet.
 - Platforms: chatgpt, perplexity, gemini, claude
 - Applies when: a brand whose positioning is repeated by outlets that are not its own
 - Does not apply when: none
-- Evidence for: e-202612-0097, e-202612-0190, e-202612-0710
+- Evidence for: e-202612-0097, e-202612-0190, e-202612-0710, e-202612-n0146
 - Evidence against: none
 - Would change it: A controlled comparison showing AI answers cite a brand no more often after independent coverage than before it.
 - Reviewed: 2026-12-04

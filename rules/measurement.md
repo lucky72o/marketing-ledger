@@ -104,7 +104,7 @@ The day counts are a working rule of thumb, not a measured threshold.
 - Applies when: Sites the report has rolled out to (all sites by 31 Aug 2026)
 - Does not apply when: Sites that need click or position data for AI features
 - Evidence for: e-202612-0004, e-202612-n0034
-- Evidence against: e-202612-n0029, e-202612-n0017, e-202612-n0047, e-202612-n0092
+- Evidence against: e-202612-n0029, e-202612-n0017, e-202612-n0047, e-202612-n0092, e-202612-n0176
 - Would change it: Google adding clicks, CTR or position to the report
 - Reviewed: 2026-12-04
 - Review by: 2027-06-02
@@ -220,17 +220,17 @@ This is one vendor's research.
 - Flags: none
 - Was: none
 
-## measurement-015: Most visits that follow an AI recommendation do not arrive as AI referral traffic, so referral reports undercount AI influence.
+## measurement-015: In one test, GA4's "AI Assistant" channel caught 6 of 24 clicks from AI assistants, and clicks from ChatGPT business workspace, Codex, Claude and Copilot carried no referrer and no UTM and showed as Direct, so referral reports can undercount AI visits.
 
 - Grade: Unproven
 - Reads as: A claim to watch
 - Platforms: none
-- Applies when: Judging AI impact from referral or channel reports
-- Does not apply when: none
-- Evidence for: e-202612-0019
+- Applies when: Judging AI impact from referral or channel reports, such as the GA4 "AI Assistant" channel
+- Does not apply when: Clicks that the channel report did catch (6 of the 24 in the test)
+- Evidence for: e-202612-n0163, e-202612-n0165
 - Evidence against: none
 - Would change it: Journey data showing most post-recommendation visits carry an AI referral marker
-- Reviewed: 2026-12-04
+- Reviewed: 2026-12-21
 - Review by: 2027-06-02
 - Flags: none
 - Was: none
@@ -368,7 +368,7 @@ Studies report different sizes of drop, from single digits to well over half.
 - Platforms: claude
 - Applies when: Reading GA4 traffic reports to count visits that come from Claude's citation links
 - Does not apply when: AI engines that pass a referrer or a tag on their citation links
-- Evidence for: e-202612-n0077
+- Evidence for: e-202612-n0077, e-202612-n0165
 - Evidence against: none
 - Would change it: A test showing that clicks from Claude's citation links arrive with a referrer or a tag that GA4 can attribute
 - Reviewed: 2026-12-12
