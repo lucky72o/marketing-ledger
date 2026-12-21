@@ -220,14 +220,14 @@ This is one vendor's research.
 - Flags: none
 - Was: none
 
-## measurement-015: In one test, GA4's "AI Assistant" channel caught 6 of 24 clicks from AI assistants, and clicks from ChatGPT business workspace, Codex, Claude and Copilot carried no referrer and no UTM and showed as Direct, so referral reports can undercount AI visits.
+## measurement-015: Most visits that follow an AI recommendation do not arrive as AI referral traffic, so referral reports undercount AI influence.
 
 - Grade: Unproven
 - Reads as: A claim to watch
 - Platforms: none
-- Applies when: Judging AI impact from referral or channel reports, such as the GA4 "AI Assistant" channel
-- Does not apply when: Clicks that the channel report did catch (6 of the 24 in the test)
-- Evidence for: e-202612-n0163, e-202612-n0165
+- Applies when: Judging AI impact from referral or channel reports
+- Does not apply when: none
+- Evidence for: e-202612-0019, e-202612-n0163, e-202612-n0165
 - Evidence against: none
 - Would change it: Journey data showing most post-recommendation visits carry an AI referral marker
 - Reviewed: 2026-12-21
