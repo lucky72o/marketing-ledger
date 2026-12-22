@@ -375,3 +375,18 @@ Studies report different sizes of drop, from single digits to well over half.
 - Review by: none
 - Flags: none
 - Was: none
+
+## measurement-025: In Google Search Console data, AI clicks are already counted within the all-of-Search numbers, so report AI as a share of the whole and do not add it to the total.
+
+- Grade: Unproven
+- Reads as: A claim to watch
+- Platforms: google
+- Applies when: Reporting Search Console AI figures next to overall Search figures
+- Does not apply when: AI data from sources outside Search Console, such as referral analytics for AI chat domains
+- Evidence for: e-202612-n0261
+- Evidence against: none
+- Would change it: Google documentation or data showing that AI figures in Search Console are counted separately from the all-of-Search totals
+- Reviewed: 2026-12-22
+- Review by: none
+- Flags: none
+- Was: none

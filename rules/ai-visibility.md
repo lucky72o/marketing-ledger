@@ -11,7 +11,7 @@ Own results: none yet.
 - Platforms: chatgpt, claude, perplexity, gemini
 - Applies when: Brand and category questions where the user asks which product to pick
 - Does not apply when: Categories where AI engines mostly cite company sites (see the owned-content rule)
-- Evidence for: e-202612-0168, e-202612-0016
+- Evidence for: e-202612-0168, e-202612-0016, e-202612-n0205
 - Evidence against: none
 - Would change it: A tracked sample of buying-question answers in which the brand's own site is the most cited source
 - Reviewed: 2026-12-04
@@ -802,7 +802,7 @@ One of the two sources is a single service site.
 - Applies when: none
 - Does not apply when: none
 - Evidence for: e-202612-0208
-- Evidence against: none
+- Evidence against: e-202612-n0193
 - Would change it: A test where adding schema does not change AI citations or understanding
 - Reviewed: 2026-12-04
 - Review by: 2027-03-04
