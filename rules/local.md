@@ -110,3 +110,18 @@ A single case reported by the agency that did the work.
 - Review by: 2027-06-02
 - Flags: none
 - Was: Likely, retired 2025-11-03
+
+## local-008: The recency and velocity of a business's Google reviews affect local rankings more than the number of reviews alone.
+
+- Grade: Unproven
+- Reads as: A claim to watch
+- Platforms: google
+- Applies when: Businesses with a Google Business Profile that collect reviews
+- Does not apply when: none
+- Evidence for: e-202612-n0282
+- Evidence against: none
+- Would change it: A study or Google statement showing review count matters as much as or more than review recency and velocity
+- Reviewed: 2026-12-23
+- Review by: none
+- Flags: none
+- Was: none

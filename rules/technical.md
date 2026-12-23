@@ -957,3 +957,18 @@ Thresholds are set by Google and may change.
 - Review by: none
 - Flags: none
 - Was: none
+
+## technical-063: In one case, Cloudflare's standard Bot Fight Mode ran independently of custom WAF skip rules, so a skip rule written to let bots in does not by itself exempt them from Bot Fight Mode.
+
+- Grade: Unproven
+- Reads as: A claim to watch
+- Platforms: none
+- Applies when: Sites behind Cloudflare that use custom WAF skip rules to let crawlers or AI bots through while standard Bot Fight Mode is on, as described for one site
+- Does not apply when: Sites not behind Cloudflare, or sites with Bot Fight Mode turned off
+- Evidence for: e-202612-n0236
+- Evidence against: none
+- Would change it: Cloudflare documentation or tests showing that custom WAF skip rules do bypass standard Bot Fight Mode
+- Reviewed: 2026-12-23
+- Review by: none
+- Flags: none
+- Was: none

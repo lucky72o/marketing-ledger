@@ -1102,3 +1102,18 @@ The range is widely repeated and rarely sourced to a link.
 - Was: none
 
 The analysis gives no word count for a direct answer; it measures position in the page only.
+
+## ai-visibility-070: On generic "best X" questions that name no brand, AI assistants rarely put the same brand first: across 198 such questions, all six assistants studied agreed on the first brand only 11% of the time.
+
+- Grade: Unproven
+- Reads as: A claim to watch
+- Platforms: none
+- Applies when: Generic best X questions with no brand named, compared across six AI assistants in one study
+- Does not apply when: Questions that name a brand, and repeated answers within a single assistant
+- Evidence for: e-202612-n0272
+- Evidence against: none
+- Would change it: A study of similar generic questions finding that the assistants name the same first brand most of the time
+- Reviewed: 2026-12-23
+- Review by: none
+- Flags: none
+- Was: none

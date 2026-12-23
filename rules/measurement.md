@@ -390,3 +390,18 @@ Studies report different sizes of drop, from single digits to well over half.
 - Review by: none
 - Flags: none
 - Was: none
+
+## measurement-026: In one case, a Google AI Overview listing local businesses replaced the local pack across a whole city for a client's top keywords, and a rank tracking tool that only looked for local packs did not capture it.
+
+- Grade: Unproven
+- Reads as: A claim to watch
+- Platforms: google
+- Applies when: Local keywords tracked with a tool that reports only local pack positions
+- Does not apply when: Queries where the local pack still shows, or trackers that also record AI Overviews
+- Evidence for: e-202612-n0281
+- Evidence against: none
+- Would change it: Evidence that rank trackers record local businesses shown in AI Overviews, or that AI Overviews do not replace the local pack
+- Reviewed: 2026-12-23
+- Review by: none
+- Flags: none
+- Was: none

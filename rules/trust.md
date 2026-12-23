@@ -377,7 +377,7 @@ The claim has no published technical detail.
 - Platforms: google
 - Applies when: Content or tactics aimed at manipulating rankings or generative AI responses in Google Search
 - Does not apply when: AI answer engines other than Google Search
-- Evidence for: e-202612-n0089
+- Evidence for: e-202612-n0089, e-202612-n0277
 - Evidence against: none
 - Would change it: Google's spam policies no longer naming generative AI responses in Google Search as covered
 - Reviewed: 2026-12-13
