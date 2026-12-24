@@ -41,7 +41,7 @@ Own results: none yet.
 - Platforms: none
 - Applies when: Sites behind a WAF or CDN bot protection
 - Does not apply when: none
-- Evidence for: e-202612-0055
+- Evidence for: e-202612-0055, e-202612-n0247, e-202612-n0248
 - Evidence against: none
 - Would change it: Evidence that agents get through bot challenges as often as through open pages
 - Reviewed: 2026-12-04
