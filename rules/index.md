@@ -1,6 +1,6 @@
 # Marketing Ledger rules
 
-- [How search and AI answer engines pick sources](how-engines-pick-sources.md): How Google, Bing, ChatGPT, Perplexity, Gemini and Claude choose which pages to retrieve, rank and cite in search results and AI answers. Confirmed 2, Likely 2, Contested 0, Unproven 28, Retired 0. Last change 2026-12-12.
+- [How search and AI answer engines pick sources](how-engines-pick-sources.md): How Google, Bing, ChatGPT, Perplexity, Gemini and Claude choose which pages to retrieve, rank and cite in search results and AI answers. Confirmed 2, Likely 2, Contested 0, Unproven 29, Retired 0. Last change 2026-12-25.
 - [Keyword and topic research, search intent](keyword-research.md): How to choose target keywords and topics, read search intent, judge demand and competition, and find new topics. Confirmed 0, Likely 0, Contested 0, Unproven 31, Retired 0. Last change 2026-12-04.
 - [Blogging: page types, page anatomy, information gain, cadence](blogging.md): Which kinds of blog pages to publish, how to lay out a page, how to add information competitors lack, how to organise posts into clusters, and how often to publish. Confirmed 1, Likely 4, Contested 1, Unproven 40, Retired 0. Last change 2026-12-04.
 - [On-page: titles, meta, headings, internal and external links](on-page.md): How titles, meta descriptions, headings, URLs, internal links, outbound links and page-level trust signals are written and used, for search and for AI answers. Confirmed 1, Likely 0, Contested 1, Unproven 40, Retired 0. Last change 2026-12-12.

@@ -503,3 +503,18 @@ Presented as a theory by its source, not a measured result.
 - Review by: none
 - Flags: none
 - Was: none
+
+## how-engines-pick-sources-033: In one check of "best software" searches, vendor-first vendor lists fell from 37% of Google AI Overview links in June to 2% in December, while vendor product pages rose from 12% to 45%.
+
+- Grade: Unproven
+- Reads as: A claim to watch
+- Platforms: google
+- Applies when: Google AI Overviews on "best software" searches, in one check comparing June and December
+- Does not apply when: Other query types, other AI engines, and classic Google results
+- Evidence for: e-202612-n0265
+- Evidence against: none
+- Would change it: A larger data set showing vendor-first lists still hold a large share of AI Overview links on best software searches, or that product pages did not gain share
+- Reviewed: 2026-12-25
+- Review by: none
+- Flags: none
+- Was: none
