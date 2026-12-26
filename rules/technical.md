@@ -181,7 +181,7 @@ ChatGPT Search inclusion is managed through OAI-SearchBot, not ChatGPT-User.
 - Applies when: Sites that want to be cited by these assistants
 - Does not apply when: Google, which does not use these files
 - Evidence for: e-202612-0059
-- Evidence against: e-202612-n0076
+- Evidence against: e-202612-n0076, e-202612-n0288
 - Would change it: A test showing these assistants never fetch or use llms.txt when present
 - Reviewed: 2026-12-04
 - Review by: 2027-06-02
