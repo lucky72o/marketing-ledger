@@ -11,7 +11,7 @@ Own results: none yet.
 - Platforms: google, chatgpt, perplexity, gemini, claude
 - Applies when: Pages whose content is injected by client-side JavaScript
 - Does not apply when: none
-- Evidence for: e-202612-0056, e-202612-0184, e-202612-0261, e-202612-n0019, e-202612-n0115
+- Evidence for: e-202612-0056, e-202612-0184, e-202612-0261, e-202612-n0019, e-202612-n0115, e-202612-n0300
 - Evidence against: none
 - Would change it: A controlled test showing agents and crawlers read JavaScript-injected content as reliably as server-rendered content
 - Reviewed: 2026-12-04
