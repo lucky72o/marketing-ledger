@@ -382,7 +382,7 @@ The source claims time on page is a ranking signal, which is not shown here.
 - Platforms: google
 - Applies when: Public social posts
 - Does not apply when: none
-- Evidence for: e-202612-0648, e-202612-0649, e-202612-0650
+- Evidence for: e-202612-0648, e-202612-0649, e-202612-0650, e-202612-n0306
 - Evidence against: none
 - Would change it: Index checks showing most public social posts are not indexed or drop out within days
 - Reviewed: 2026-12-04
