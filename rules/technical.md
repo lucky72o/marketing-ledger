@@ -6,16 +6,16 @@ Own results: none yet.
 
 ## technical-001: Put the main content in the initial server-rendered HTML, because crawlers and AI agents mostly read what the first response contains and read JavaScript-only content poorly.
 
-- Grade: Unproven
-- Reads as: A claim to watch
+- Grade: Likely
+- Reads as: Do this unless it costs a lot
 - Platforms: google, chatgpt, perplexity, gemini, claude
 - Applies when: Pages whose content is injected by client-side JavaScript
 - Does not apply when: none
-- Evidence for: e-202612-0056, e-202612-0184, e-202612-0261, e-202612-n0019, e-202612-n0115, e-202612-n0300
+- Evidence for: e-202612-0056, e-202612-0184, e-202612-0261, e-202612-n0019, e-202612-n0115, e-202612-n0300, e-202612-n0326
 - Evidence against: none
 - Would change it: A controlled test showing agents and crawlers read JavaScript-injected content as reliably as server-rendered content
-- Reviewed: 2026-12-04
-- Review by: 2027-06-02
+- Reviewed: 2026-12-29
+- Review by: 2027-06-27
 - Flags: none
 - Was: none
 

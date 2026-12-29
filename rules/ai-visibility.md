@@ -11,7 +11,7 @@ Own results: none yet.
 - Platforms: chatgpt, claude, perplexity, gemini
 - Applies when: Brand and category questions where the user asks which product to pick
 - Does not apply when: Categories where AI engines mostly cite company sites (see the owned-content rule)
-- Evidence for: e-202612-0168, e-202612-0016, e-202612-n0205, e-202612-n0307
+- Evidence for: e-202612-0168, e-202612-0016, e-202612-n0205, e-202612-n0307, e-202612-n0342
 - Evidence against: none
 - Would change it: A tracked sample of buying-question answers in which the brand's own site is the most cited source
 - Reviewed: 2026-12-04
@@ -867,7 +867,7 @@ Vendor research from a company selling a scanner.
 - Platforms: chatgpt
 - Applies when: Measuring AI visibility through cited sources
 - Does not apply when: none
-- Evidence for: e-202612-0380
+- Evidence for: e-202612-0380, e-202612-n0362
 - Evidence against: none
 - Would change it: A test showing recommendations change when the cited sources are removed or changed
 - Reviewed: 2026-12-04

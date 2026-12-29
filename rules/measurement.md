@@ -150,7 +150,7 @@ The report is in beta and its fields may change.
 - Platforms: none
 - Applies when: Any test of whether a brand or page appears in AI answers
 - Does not apply when: none
-- Evidence for: e-202612-0068, e-202612-0379
+- Evidence for: e-202612-0068, e-202612-0379, e-202612-n0340
 - Evidence against: none
 - Would change it: Showing that repeated runs of the same query return stable answers
 - Reviewed: 2026-12-04
