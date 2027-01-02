@@ -292,3 +292,48 @@ Earlier advice to add FAQ schema to win Google results is out of date: Google en
 - Review by: 2027-06-02
 - Flags: none
 - Was: Likely, retired 2024-11-21
+
+## structured-data-020: Google says it uses structured data to understand a page's content and to show that content as a rich result, a richer appearance in search results.
+
+- Grade: Confirmed
+- Reads as: Do this
+- Platforms: google
+- Applies when: pages in Google Search that carry structured data
+- Does not apply when: search and AI engines other than Google
+- Evidence for: e-202701-n0007
+- Evidence against: none
+- Would change it: Google documentation saying it no longer uses structured data to understand page content or to show rich results
+- Reviewed: 2027-01-02
+- Review by: 2027-07-01
+- Flags: none
+- Was: none
+
+## structured-data-021: Google says to indicate paywalled content on a site to help it differentiate that content from cloaking, which violates its spam policies.
+
+- Grade: Confirmed
+- Reads as: Do this
+- Platforms: google
+- Applies when: sites with paywalled content that Google crawls
+- Does not apply when: sites with no paywalled content
+- Evidence for: e-202701-n0008
+- Evidence against: none
+- Would change it: Google documentation dropping this advice or saying paywalled content is no longer at risk of being read as cloaking
+- Reviewed: 2027-01-02
+- Review by: 2027-07-01
+- Flags: none
+- Was: none
+
+## structured-data-022: Google says information about an organization, such as logo, legal name, address, contact information and company identifiers, can show up in knowledge panels.
+
+- Grade: Confirmed
+- Reads as: Do this
+- Platforms: google
+- Applies when: organization sites that give Google this information
+- Does not apply when: search and AI engines other than Google
+- Evidence for: e-202701-n0009
+- Evidence against: none
+- Would change it: Google documentation saying organization information no longer shows up in knowledge panels
+- Reviewed: 2027-01-02
+- Review by: 2027-07-01
+- Flags: none
+- Was: none

@@ -653,7 +653,7 @@ This rests on one reported case.
 - Platforms: google
 - Applies when: Google Search results shown to users within the EEA, for pages that break the site reputation policy
 - Does not apply when: Results shown to users outside the EEA
-- Evidence for: e-202612-n0050, e-202612-n0091
+- Evidence for: e-202612-n0050, e-202612-n0091, e-202701-n0005
 - Evidence against: none
 - Would change it: Google documentation stating that manual actions for site reputation abuse do affect results shown in the EEA, or that the separate categorization no longer applies there
 - Reviewed: 2026-12-13

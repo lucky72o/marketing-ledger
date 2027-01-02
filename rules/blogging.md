@@ -719,3 +719,18 @@ The top-channel finding is a self-reported survey.
 - Review by: 2027-06-02
 - Flags: none
 - Was: none
+
+## blogging-047: In one case, removing an accordion from a page lowered quick backs, raised scroll depth and "Request quote" clicks, and rankings also improved.
+
+- Grade: Unproven
+- Reads as: A claim to watch
+- Platforms: google
+- Applies when: pages that hide content inside an accordion and seek engagement and quote requests
+- Does not apply when: pages with no accordion; one test does not show the same result on other sites
+- Evidence for: e-202701-n0001
+- Evidence against: none
+- Would change it: Tests on other sites where removing an accordion does not improve engagement or rankings, or makes them worse.
+- Reviewed: 2027-01-02
+- Review by: none
+- Flags: none
+- Was: none

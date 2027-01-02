@@ -518,3 +518,33 @@ Presented as a theory by its source, not a measured result.
 - Review by: none
 - Flags: none
 - Was: none
+
+## how-engines-pick-sources-034: Google uses mobile-first indexing and gives more weight to content that can be seen without scrolling.
+
+- Grade: Unproven
+- Reads as: A claim to watch
+- Platforms: google
+- Applies when: pages indexed by Google, judged by their mobile version
+- Does not apply when: search and AI engines other than Google
+- Evidence for: e-202701-n0003
+- Evidence against: none
+- Would change it: A Google statement or a test showing that content placed below the first screen is weighted the same as content seen without scrolling.
+- Reviewed: 2027-01-02
+- Review by: none
+- Flags: none
+- Was: none
+
+## how-engines-pick-sources-035: Google says it generally presumes that individual pages, including new ones, match the overall quality of the other pages on their domain.
+
+- Grade: Confirmed
+- Reads as: Do this
+- Platforms: google
+- Applies when: Pages in Google Search, including newly published pages on an existing domain
+- Does not apply when: Search and AI engines other than Google
+- Evidence for: e-202701-n0006
+- Evidence against: none
+- Would change it: Google documentation saying it judges each page's quality with no presumption from the rest of the domain
+- Reviewed: 2027-01-02
+- Review by: 2027-04-02
+- Flags: none
+- Was: none
